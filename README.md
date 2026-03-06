@@ -25,17 +25,17 @@
 
 ### 🚀 Selected Projects
 
-#### 📽️ [Video Transcoding Platform](https://github.com/zeyong-jiang)
+#### 📽️ [Video Transcoding Platform](https://github.com/zeyong-jiang/video-transcoding-platform)
 *Engineered a scalable microservices architecture to optimize video processing throughput.*
 - **Key Tech**: Docker, FastAPI, RabbitMQ, Redis, FFmpeg.
 - **Impact**: Optimized transcoding throughput by implementing an FFmpeg-based parallel pipeline, significantly reducing latency through efficient multi-core resource distribution.
 
-#### 🧠 [Algorithm Visualizer](https://github.com/zeyong-jiang)
+#### 🧠 [Algorithm Visualizer](https://github.com/zeyong-jiang/Algorithm-Visualizer)
 *A high-performance visualization engine for core computer science algorithms.*
 - **Key Tech**: Python, Next.js, TypeScript, Tailwind CSS.
 - **Impact**: Developed a React visualization engine using **ES6 Generators** to enable bi-directional step control for 12+ core algorithms like DFS and Heaps.
 
-#### 📱 [Instagram Full-Stack Clone](https://github.com/zeyong-jiang)
+#### 📱 [Instagram Full-Stack Clone](https://github.com/zeyong-jiang/Instagram-Full-Stack-Clone)
 *Real-time social application with high-performance dynamic feeds.*
 - **Key Tech**: React Native, Clerk, Convex, Expo, Node.js.
 - **Impact**: Implemented real-time data synchronization and custom image caching strategies to optimize rendering performance for media-heavy feeds.
